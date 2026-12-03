@@ -1,39 +1,15 @@
-### Hi there 👋
+### Hi there, I'm Haejung Jung 👋
 
-### 🤞 Nice way to meet me
+I am an M.S. in Computer Science applicant and graduate student focused on **Human-Centered AI, Data-Intensive Systems, and Practical Software Engineering**. Coming from a background in digital advertising analytics and financial data quality control, I transitioned into computer science through formal CS coursework, intensive AI engineering training, and graduate-level quantitative study.
 
-<img src="https://img.shields.io/badge/Python-FFD43B?style=for-the-badge&logo=python&logoColor=blue">
-<img src="https://img.shields.io/badge/MySQL-005C84?style=for-the-badge&logo=mysql&logoColor=white">
-<img src="https://img.shields.io/badge/Elastic_Search-005571?style=for-the-badge&logo=elasticsearch&logoColor=white">
-<img src="https://img.shields.io/badge/Spring-6DB33F?style=for-the-badge&logo=spring&logoColor=white">
+#### 🔍 Featured Work & Projects
+- **AI & Data Engineering (`woorifisa_final_ai`, `teambuja`):** Data preprocessing and predictive modeling for a commercial district recommendation service built on Seoul public data, and a MyData-based auction participation service (Hackathon Excellence Award, Woori FIS Future FinTech Lab).
+- **Blockchain Systems (`Jungleechainss`):** Java-based blockchain implementation that reached the finals of the 2023 Blockchain FinTech Competition hosted by Korea's Ministry of Science and ICT.
+- **Probabilistic Modeling:** Bayesian A/B testing applied to digital advertising data (Stanford CS 109).
 
-<p>
-  <a href="https://haejungg97.github.io/html_test/" target="_blank"><img src="https://img.shields.io/badge/Tech_Blog-DD0B78?style=flat-square&logo=GitHub%20Sponsors&logoColor=white"/></a>
-</p>
+#### 🌱 Community & Leadership
+- **Founder, Small Dog With Big Heart (SDBH):** Building and managing a nonprofit platform connecting rescued small dogs in South Korea with adoptive families in the United States.  
+  👉 Visit SDBH: [Small Dog With Big Heart]([SDBH 웹사이트 URL])
 
-<p>
-  👋&nbsp; Hi there! I'm <b>full stack developer</b> skilled in API, WEB, and APP.🚀<br/>
-  I have experience 7 years of Android development and 2 years of iOS development.<br/>
-  At present, I have been interested in creating Graph-QL APIs with Quarkus and a web screen with React.<br/>
-  Sometimes I develop cross-platforms mobile app like ReactNative or Flutter. (but prefer native💖)<br/><br/>
-  I enjoy hiking, swimming, dive and surf. ⛰ 🏄<br/>
-  I hope to develop every beautiful things. ✨ <br/><br/>
-</p>
-
-
-### 💪 Skills
-#### Platforms & Languages
-<p>
-  <img src="https://img.shields.io/badge/Quarkus-4695EB?style=flat-square&logo=Quarkus&logoColor=white"/>
-  <img src="https://img.shields.io/badge/React-61DAFB?style=flat-square&logo=React&logoColor=black"/>
-  <img src="https://img.shields.io/badge/ReactNative-61DAFB?style=flat-square&logo=React&logoColor=black"/>
-  <img src="https://img.shields.io/badge/Android-3DDC84?style=flat-square&logo=Android&logoColor=white"/>
-  <img src="https://img.shields.io/badge/iOS-000000?style=flat-square&logo=iOS&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Flutter-02569B?style=flat-square&logo=Flutter&logoColor=white"/>
-</p>
-<p>
-  <img src="https://img.shields.io/badge/Kotlin-0095D5?style=flat-square&logo=Kotlin&logoColor=white"/> 
-  <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=TypeScript&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Java-007396?style=flat-square&logo=Java&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Swift-FA7343?style=flat-square&logo=Swift&logoColor=white"/>
-</p>
+#### 🛠 Tools & Languages
+`Python` · `SQL` · `Java` · `Jupyter Notebook` · `NumPy / SciPy / Matplotlib`
