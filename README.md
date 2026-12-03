@@ -9,7 +9,7 @@ I am an M.S. in Computer Science applicant and graduate student focused on **Hum
 
 #### 🌱 Community & Leadership
 - **Founder, Small Dog With Big Heart (SDBH):** Building and managing a nonprofit platform connecting rescued small dogs in South Korea with adoptive families in the United States.  
-  👉 Visit SDBH: [Small Dog With Big Heart]([SDBH 웹사이트 URL])
+  👉 Visit SDBH: [Small Dog With Big Heart]([(https://smalldogwithbigheart.org/)])
 
 #### 🛠 Tools & Languages
 `Python` · `SQL` · `Java` · `Jupyter Notebook` · `NumPy / SciPy / Matplotlib`
