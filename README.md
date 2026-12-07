@@ -8,8 +8,10 @@ I am an M.S. in Computer Science applicant and graduate student focused on **Hum
 - **Probabilistic Modeling:** Bayesian A/B testing applied to digital advertising data (Stanford CS 109).
 
 #### 🌱 Community & Leadership
-- **Founder, Small Dog With Big Heart (SDBH):** Building and managing a nonprofit platform connecting rescued small dogs in South Korea with adoptive families in the United States.  
-  👉 Visit SDBH: [smalldogwithbigheart.org](https://smalldogwithbigheart.org/)
+- **Co-founder, Small Dog With Big Heart (SDBH):** Building and managing a nonprofit platform connecting rescued small dogs in South Korea with adoptive families in the United States.  
+  👉 Visit SDBH: [smalldogwithbigheart.com](https://www.smalldogwithbigheart.com/)
+
+  
 
 #### 🛠 Tools & Languages
 `Python` · `SQL` · `Java` · `Jupyter Notebook` · `NumPy / SciPy / Matplotlib`
